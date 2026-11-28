@@ -3431,5 +3431,5 @@ async function loadAll(){try{await subida()}catch(e){}try{await pend()}catch(e){
 })();
 </script>
 <script>(function(){const KIFEED=()=>(async()=>{let d=(typeof FEEDD!=='undefined'&&FEEDD&&FEEDD.ki_ladder)?FEEDD.ki_ladder:null; if(!d){try{d=await fetch('ki_ladder.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())}catch(e){return}} return d})().then(d=>{const c=((d.niveles||[])[0]||{}).comparacion_recompensa; if(!c) return;const row=(nm,x)=>'<tr><td><b>'+nm+'</b></td><td>'+x.peleas+'</td><td>'+x.combo_medio+'</td><td>'+x.combo_max+'</td><td>'+Math.round(100*x.pct_combo3)+'%</td><td>'+Math.round(100*x.win)+'%</td></tr>';const t=document.getElementById('ki_cmp'); if(t) t.innerHTML='<tr><th>Recompensa</th><th>Peleas</th><th>Combo medio</th><th>Combo máx</th><th>Combos de 3 o más</th><th>Ganadas</th></tr>'+row('Antes',c.antes)+row('Después',c.despues);}).catch(()=>{});
-  KIFEED(); setInterval(KIFEED, 300000);})();</script>
+  KIFEED(); setInterval(async()=>{try{if(typeof feedLoad==='function')await feedLoad();}catch(e){} KIFEED();}, 60000);})();</script>
 </body></html>
