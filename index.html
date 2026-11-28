@@ -3411,4 +3411,18 @@ async function viz(){try{const c=await J('chart_watch_daily');$('viz_img').src='
 async function loadAll(){try{await subida()}catch(e){}try{await pend()}catch(e){}try{await aplic()}catch(e){}try{await purg()}catch(e){}try{await pedidoDia()}catch(e){}try{await chvid()}catch(e){}try{await viz()}catch(e){}try{await machq()}catch(e){}try{await scOrders()}catch(e){}try{await scStates()}catch(e){}try{await daily()}catch(e){$('v_meta').textContent='sin datos de videos aún'}try{await loadm()}catch(e){}try{await music()}catch(e){}try{await imgs()}catch(e){}afect();trims();$('b_earn').href=iss('run earnings-fix','Ejecutar earnings-fix desde el panel.')}
 (async()=>{try{CFG=await (await fetch('data/config.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){CFG={}}
  if(KEY&&await chk(KEY))apply(true);else{localStorage.removeItem('k');KEY=''}})();
-</script></body></html>
+</script><script>
+(function(){
+  fetch('ki_ladder.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+    const f=(v,d2)=>v==null?'—':Number(v).toFixed(d2);
+    (d.niveles||[]).forEach(n=>{
+      const t=document.getElementById('ki_t'+n.nivel), e=document.getElementById('ki_e'+n.nivel), st=document.getElementById('ki_s'+n.nivel);
+      if(t) t.textContent = n.win_train==null?'—':(f(n.win_train*100,0)+'% ('+n.n_train+')');
+      if(e) e.textContent = n.win_eval==null?'—':(f(n.win_eval*100,0)+'% ('+n.n_eval+')');
+      if(st) st.textContent = (n.estado||'') + (n.best_combo_avg!=null?' · combo medio '+n.best_combo_avg+', máx '+n.best_combo_max:'');
+    });
+    const h=document.querySelector('#ki_lad + .mu'); if(h) h.textContent='Actualizado '+(d.updated||'')+' · versión '+(d.version||'');
+  }).catch(()=>{});
+})();
+</script>
+</body></html>
