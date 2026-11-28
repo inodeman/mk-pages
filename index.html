@@ -3416,7 +3416,7 @@ async function loadAll(){try{await subida()}catch(e){}try{await pend()}catch(e){
     const f=(v,d2)=>v==null?'—':Number(v).toFixed(d2);
     (d.niveles||[]).forEach(n=>{
       const g=id=>document.getElementById(id+n.nivel);
-      const pe=(w,t)=>(t&&w!=null)?'<b>'+Math.round(100*w/t)+'%</b> <small class="mu">'+w+'/'+t+'</small>':'<span class="mu">sin datos</span>';
+      const pe=(w,t)=>(t&&w!=null)?'<b>'+w+' - '+(t-w)+'</b> <small class="mu">('+Math.round(100*w/t)+'%)</small>':'<span class="mu">sin datos</span>';
       const wt=n.win_train==null?null:Math.round(n.win_train*n.n_train), we=n.win_eval==null?null:Math.round(n.win_eval*n.n_eval);
       if(g('ki_t')) g('ki_t').innerHTML=pe(wt,n.n_train);
       if(g('ki_e')) g('ki_e').innerHTML=pe(we,n.n_eval);
