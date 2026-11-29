@@ -284,190 +284,190 @@
    {
     "maquina": "Box",
     "id": 1,
-    "peleas": 186,
-    "pasos_s": 8.23
+    "peleas": 164,
+    "pasos_s": 7.29
    },
    {
     "maquina": "Box",
     "id": 2,
-    "peleas": 179,
-    "pasos_s": 8.03
+    "peleas": 158,
+    "pasos_s": 7.13
    },
    {
     "maquina": "Box",
     "id": 3,
-    "peleas": 188,
-    "pasos_s": 8.95
-   },
-   {
-    "maquina": "Box",
-    "id": 4,
-    "peleas": 180,
+    "peleas": 166,
     "pasos_s": 8.03
    },
    {
     "maquina": "Box",
+    "id": 4,
+    "peleas": 157,
+    "pasos_s": 7.15
+   },
+   {
+    "maquina": "Box",
     "id": 5,
-    "peleas": 174,
-    "pasos_s": 7.92
+    "peleas": 155,
+    "pasos_s": 7.11
    },
    {
     "maquina": "Box",
     "id": 6,
-    "peleas": 180,
-    "pasos_s": 8.13
+    "peleas": 159,
+    "pasos_s": 7.25
    },
    {
     "maquina": "Box",
     "id": 7,
-    "peleas": 182,
-    "pasos_s": 8.33
+    "peleas": 160,
+    "pasos_s": 7.42
    },
    {
     "maquina": "Box",
     "id": 8,
-    "peleas": 236,
-    "pasos_s": 10.42
+    "peleas": 209,
+    "pasos_s": 9.26
    },
    {
     "maquina": "Box",
     "id": 9,
-    "peleas": 230,
-    "pasos_s": 10.45
+    "peleas": 201,
+    "pasos_s": 9.26
    },
    {
     "maquina": "Box",
     "id": 10,
-    "peleas": 241,
-    "pasos_s": 11.84
+    "peleas": 211,
+    "pasos_s": 10.58
    },
    {
     "maquina": "Mac",
     "id": 81,
-    "peleas": 149,
-    "pasos_s": 6.77
+    "peleas": 129,
+    "pasos_s": 5.9
    },
    {
     "maquina": "Mac",
     "id": 82,
-    "peleas": 148,
-    "pasos_s": 6.69
+    "peleas": 129,
+    "pasos_s": 5.91
    },
    {
     "maquina": "Mac",
     "id": 83,
-    "peleas": 146,
-    "pasos_s": 6.7
+    "peleas": 128,
+    "pasos_s": 5.93
    },
    {
     "maquina": "Mac",
     "id": 84,
-    "peleas": 148,
-    "pasos_s": 6.76
+    "peleas": 128,
+    "pasos_s": 5.91
    },
    {
     "maquina": "Mac",
     "id": 85,
-    "peleas": 145,
-    "pasos_s": 6.57
+    "peleas": 127,
+    "pasos_s": 5.8
    },
    {
     "maquina": "Mac",
     "id": 86,
-    "peleas": 145,
-    "pasos_s": 6.61
+    "peleas": 126,
+    "pasos_s": 5.79
    },
    {
     "maquina": "Mac",
     "id": 87,
-    "peleas": 148,
-    "pasos_s": 6.77
+    "peleas": 127,
+    "pasos_s": 5.95
    },
    {
     "maquina": "Mac",
     "id": 88,
-    "peleas": 149,
-    "pasos_s": 6.62
+    "peleas": 131,
+    "pasos_s": 5.9
    },
    {
     "maquina": "Servidor",
     "id": 211,
-    "peleas": 76,
-    "pasos_s": 3.41
+    "peleas": 66,
+    "pasos_s": 2.97
    },
    {
     "maquina": "Servidor",
     "id": 212,
-    "peleas": 77,
-    "pasos_s": 3.5
+    "peleas": 66,
+    "pasos_s": 3.05
    },
    {
     "maquina": "Servidor",
     "id": 213,
-    "peleas": 79,
-    "pasos_s": 3.53
+    "peleas": 68,
+    "pasos_s": 3.07
    },
    {
     "maquina": "Servidor",
     "id": 214,
-    "peleas": 78,
-    "pasos_s": 3.46
+    "peleas": 67,
+    "pasos_s": 3.02
    },
    {
     "maquina": "Servidor",
     "id": 215,
-    "peleas": 78,
-    "pasos_s": 3.44
+    "peleas": 67,
+    "pasos_s": 3.0
    },
    {
     "maquina": "Servidor",
     "id": 216,
-    "peleas": 77,
-    "pasos_s": 3.45
+    "peleas": 66,
+    "pasos_s": 2.98
    },
    {
     "maquina": "Servidor",
     "id": 217,
-    "peleas": 76,
-    "pasos_s": 3.44
+    "peleas": 65,
+    "pasos_s": 2.97
    },
    {
     "maquina": "Servidor",
     "id": 218,
-    "peleas": 78,
-    "pasos_s": 3.46
+    "peleas": 67,
+    "pasos_s": 3.03
    },
    {
     "maquina": "Servidor",
     "id": 219,
-    "peleas": 77,
-    "pasos_s": 3.39
+    "peleas": 68,
+    "pasos_s": 2.96
    },
    {
     "maquina": "Servidor",
     "id": 220,
-    "peleas": 79,
-    "pasos_s": 3.41
+    "peleas": 68,
+    "pasos_s": 2.98
    }
   ],
   "maquinas": [
    {
     "maquina": "Box",
     "emuladores": 10,
-    "pasos_s": 9.03,
-    "peleas": 1976
+    "pasos_s": 8.05,
+    "peleas": 1740
    },
    {
     "maquina": "Mac",
     "emuladores": 8,
-    "pasos_s": 6.69,
-    "peleas": 1178
+    "pasos_s": 5.89,
+    "peleas": 1025
    },
    {
     "maquina": "Servidor",
     "emuladores": 10,
-    "pasos_s": 3.45,
-    "peleas": 775
+    "pasos_s": 3.0,
+    "peleas": 668
    }
   ]
  },
