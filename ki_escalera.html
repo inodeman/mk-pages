@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escalera Killer Instinct</title>
+<style>
+body{margin:0;background:#15171c;color:#ece9e1;font:15px/1.5 system-ui,-apple-system,sans-serif;padding:16px}
+h1{font-size:22px;margin:4px 0 2px}
+.s{color:#9ba1ad;font-size:13px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid #3a3e48;text-align:left}
+th{color:#9ba1ad;font-weight:600}
+.n{font-variant-numeric:tabular-nums;font-weight:700}
+</style></head><body>
+<h1>🥋 Killer Instinct · Orchid</h1>
+<div class="s" id="upd">cargando…</div>
+<table><thead><tr><th>Nivel</th><th>Entrenamiento (ganadas - perdidas)</th><th>Evaluación (ganadas - perdidas)</th><th>Combo medio / máx</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<script>
+function row(n){
+  const wt=n.w_train_total??0, nt=n.n_train_total??0, we=n.w_eval_total??0, ne=n.n_eval_total??0;
+  const p=(w,t)=>t?`<span class="n">${w} - ${t-w}</span> <small>(${Math.round(100*w/t)}%)</small>`:'<small>sin datos</small>';
+  return `<tr><td>${n.nivel}</td><td>${p(wt,nt)}</td><td>${p(we,ne)}</td><td>${n.best_combo_avg!=null?n.best_combo_avg+' / '+n.best_combo_max:'—'}</td></tr>`;
+}
+async function load(){
+  try{
+    const r=await fetch('ki_ladder.json?t='+Date.now(),{cache:'no-store'});
+    const d=await r.json();
+    document.getElementById('rows').innerHTML=(d.niveles||[]).map(row).join('');
+    document.getElementById('upd').textContent='Actualizado '+d.updated+' · versión '+d.version;
+  }catch(e){ document.getElementById('upd').textContent='sin conexión, reintentando…'; }
+}
+load(); setInterval(load, 30000);
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden) load(); });
+</script></body></html>
