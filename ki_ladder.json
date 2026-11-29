@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 10:40:01 MST",
- "version": 5804,
+ "updated": "2026-11-29 10:45:01 MST",
+ "version": 6420,
  "personaje": "Orchid",
  "cerebro": "básico de cero (sin especiales ni combos; recompensa tipo MK)",
  "frontier": 1,
@@ -10,31 +10,31 @@
    "rival": "Riptor",
    "estado": "entrenando",
    "tipo": "pelea completa (2 barras)",
-   "win_train": 0.08,
+   "win_train": 0.07,
    "n_train": 100,
-   "win_eval": 0.1,
+   "win_eval": 0.32,
    "n_eval": 50,
    "evaluadores": 2,
-   "n_train_total": 4296,
-   "w_train_total": 206,
-   "n_eval_total": 515,
-   "w_eval_total": 16,
-   "n_train_1h": 4296,
-   "w_train_1h": 206,
-   "n_eval_1h": 515,
-   "w_eval_1h": 16,
-   "eval_win_200": 0.025,
-   "eval_ko_s_200": 103.5,
-   "eval_ko_s_50": 103.5,
-   "best_combo_avg": 1.33,
+   "n_train_total": 4748,
+   "w_train_total": 232,
+   "n_eval_total": 540,
+   "w_eval_total": 27,
+   "n_train_1h": 4748,
+   "w_train_1h": 232,
+   "n_eval_1h": 540,
+   "w_eval_1h": 27,
+   "eval_win_200": 0.08,
+   "eval_ko_s_200": 125.4,
+   "eval_ko_s_50": 125.4,
+   "best_combo_avg": 1.23,
    "best_combo_max": 4,
    "umbral_max": 10,
    "pct_max_fights": 0.0,
-   "pct_combo3": 0.07,
+   "pct_combo3": 0.03,
    "movimientos_distintos": 7.0,
    "especiales_distintos": 0.0,
-   "seg_por_pelea_ganada": 44.6,
-   "dano_medio": 1.286
+   "seg_por_pelea_ganada": 44.3,
+   "dano_medio": 1.189
   },
   {
    "nivel": 2,
@@ -285,190 +285,190 @@
    {
     "maquina": "Box",
     "id": 1,
-    "peleas": 269,
-    "pasos_s": 52.01
+    "peleas": 296,
+    "pasos_s": 57.36
    },
    {
     "maquina": "Box",
     "id": 2,
-    "peleas": 273,
-    "pasos_s": 52.06
+    "peleas": 302,
+    "pasos_s": 57.35
    },
    {
     "maquina": "Box",
     "id": 3,
-    "peleas": 179,
-    "pasos_s": 59.97
+    "peleas": 188,
+    "pasos_s": 65.06
    },
    {
     "maquina": "Box",
     "id": 4,
-    "peleas": 274,
-    "pasos_s": 52.27
+    "peleas": 301,
+    "pasos_s": 57.62
    },
    {
     "maquina": "Box",
     "id": 5,
-    "peleas": 277,
-    "pasos_s": 51.74
+    "peleas": 304,
+    "pasos_s": 57.0
    },
    {
     "maquina": "Box",
     "id": 6,
-    "peleas": 271,
-    "pasos_s": 52.06
+    "peleas": 297,
+    "pasos_s": 57.31
    },
    {
     "maquina": "Box",
     "id": 7,
-    "peleas": 277,
-    "pasos_s": 51.95
+    "peleas": 303,
+    "pasos_s": 57.15
    },
    {
     "maquina": "Box",
     "id": 8,
-    "peleas": 495,
-    "pasos_s": 94.99
+    "peleas": 545,
+    "pasos_s": 105.11
    },
    {
     "maquina": "Box",
     "id": 9,
-    "peleas": 495,
-    "pasos_s": 95.63
+    "peleas": 549,
+    "pasos_s": 105.72
    },
    {
     "maquina": "Box",
     "id": 10,
-    "peleas": 336,
-    "pasos_s": 111.72
+    "peleas": 352,
+    "pasos_s": 122.39
    },
    {
     "maquina": "Mac",
     "id": 81,
-    "peleas": 59,
-    "pasos_s": 11.62
+    "peleas": 69,
+    "pasos_s": 13.5
    },
    {
     "maquina": "Mac",
     "id": 82,
-    "peleas": 58,
-    "pasos_s": 11.32
+    "peleas": 67,
+    "pasos_s": 13.2
    },
    {
     "maquina": "Mac",
     "id": 83,
-    "peleas": 57,
-    "pasos_s": 11.21
+    "peleas": 67,
+    "pasos_s": 13.19
    },
    {
     "maquina": "Mac",
     "id": 84,
-    "peleas": 59,
-    "pasos_s": 11.46
+    "peleas": 68,
+    "pasos_s": 13.19
    },
    {
     "maquina": "Mac",
     "id": 85,
-    "peleas": 58,
-    "pasos_s": 11.49
+    "peleas": 67,
+    "pasos_s": 13.25
    },
    {
     "maquina": "Mac",
     "id": 86,
-    "peleas": 59,
-    "pasos_s": 11.8
+    "peleas": 67,
+    "pasos_s": 13.48
    },
    {
     "maquina": "Mac",
     "id": 87,
-    "peleas": 60,
-    "pasos_s": 11.47
+    "peleas": 69,
+    "pasos_s": 13.23
    },
    {
     "maquina": "Mac",
     "id": 88,
-    "peleas": 59,
-    "pasos_s": 11.46
+    "peleas": 68,
+    "pasos_s": 13.18
    },
    {
     "maquina": "Servidor",
     "id": 211,
-    "peleas": 117,
-    "pasos_s": 22.84
+    "peleas": 128,
+    "pasos_s": 24.97
    },
    {
     "maquina": "Servidor",
     "id": 212,
-    "peleas": 122,
-    "pasos_s": 23.31
+    "peleas": 135,
+    "pasos_s": 25.46
    },
    {
     "maquina": "Servidor",
     "id": 213,
-    "peleas": 122,
-    "pasos_s": 23.02
+    "peleas": 133,
+    "pasos_s": 25.22
    },
    {
     "maquina": "Servidor",
     "id": 214,
-    "peleas": 118,
-    "pasos_s": 22.93
+    "peleas": 129,
+    "pasos_s": 24.89
    },
    {
     "maquina": "Servidor",
     "id": 215,
-    "peleas": 119,
-    "pasos_s": 22.88
+    "peleas": 131,
+    "pasos_s": 25.12
    },
    {
     "maquina": "Servidor",
     "id": 216,
-    "peleas": 117,
-    "pasos_s": 23.07
+    "peleas": 128,
+    "pasos_s": 25.26
    },
    {
     "maquina": "Servidor",
     "id": 217,
-    "peleas": 120,
-    "pasos_s": 22.91
+    "peleas": 131,
+    "pasos_s": 25.16
    },
    {
     "maquina": "Servidor",
     "id": 218,
-    "peleas": 123,
-    "pasos_s": 23.05
+    "peleas": 133,
+    "pasos_s": 25.19
    },
    {
     "maquina": "Servidor",
     "id": 219,
-    "peleas": 117,
-    "pasos_s": 23.19
+    "peleas": 128,
+    "pasos_s": 25.39
    },
    {
     "maquina": "Servidor",
     "id": 220,
-    "peleas": 121,
-    "pasos_s": 23.05
+    "peleas": 133,
+    "pasos_s": 25.47
    }
   ],
   "maquinas": [
    {
     "maquina": "Box",
     "emuladores": 10,
-    "pasos_s": 67.44,
-    "peleas": 3146
+    "pasos_s": 74.21,
+    "peleas": 3437
    },
    {
     "maquina": "Mac",
     "emuladores": 8,
-    "pasos_s": 11.48,
-    "peleas": 469
+    "pasos_s": 13.28,
+    "peleas": 542
    },
    {
     "maquina": "Servidor",
     "emuladores": 10,
-    "pasos_s": 23.02,
-    "peleas": 1196
+    "pasos_s": 25.21,
+    "peleas": 1309
    }
   ]
  },
