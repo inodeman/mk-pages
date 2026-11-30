@@ -12,13 +12,14 @@ th{color:#9ba1ad;font-weight:600}
 </style></head><body>
 <h1>🥋 Killer Instinct · Orchid</h1>
 <div class="s" id="upd">cargando…</div>
-<table><thead><tr><th>Nivel</th><th>Entrenamiento (ganadas - perdidas)</th><th>Evaluación (ganadas - perdidas)</th><th>Combo medio / máx</th></tr></thead>
+<table><thead><tr><th>Nivel</th><th>Entrenamiento: última hora (ganadas - perdidas)</th><th>Evaluación: última hora</th><th>Entrenamiento: últimas 100 (regla 90 %)</th><th>Evaluación: últimas 50 (regla 90 %)</th><th>Entrenamiento: total</th><th>Evaluación: total</th><th>Combo medio / máx</th><th>Estado</th></tr></thead>
 <tbody id="rows"></tbody></table>
 <script>
 function row(n){
   const wt=n.w_train_total??0, nt=n.n_train_total??0, we=n.w_eval_total??0, ne=n.n_eval_total??0;
   const p=(w,t)=>t?`<span class="n">${w} - ${t-w}</span> <small>(${Math.round(100*w/t)}%)</small>`:'<small>sin datos</small>';
-  return `<tr><td>${n.nivel}</td><td>${p(wt,nt)}</td><td>${p(we,ne)}</td><td>${n.best_combo_avg!=null?n.best_combo_avg+' / '+n.best_combo_max:'—'}</td></tr>`;
+  const r100=n.win_train==null?null:Math.round(n.win_train*n.n_train), r50=n.win_eval==null?null:Math.round(n.win_eval*n.n_eval);
+  return `<tr><td>${n.nivel}${n.rival?' · '+n.rival:''}</td><td>${p(n.w_train_1h??0,n.n_train_1h??0)}</td><td>${p(n.w_eval_1h??0,n.n_eval_1h??0)}</td><td>${r100==null?'<small>sin datos</small>':p(r100,n.n_train)}</td><td>${r50==null?'<small>sin datos</small>':p(r50,n.n_eval)}</td><td>${p(wt,nt)}</td><td>${p(we,ne)}</td><td>${n.best_combo_avg!=null?n.best_combo_avg+' / '+n.best_combo_max:'—'}</td><td>${n.estado||''}</td></tr>`;
 }
 async function load(){
   try{
