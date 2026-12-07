@@ -2,11 +2,12 @@
  "pedidos": [
   {
    "issue": 1015,
-   "nivel": "1",
+   "nivel": "?",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-07T06:10:41Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "publicado",
+   "creado": "2026-12-07T06:12:06Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/uo-h9nlpUYI"
   },
   {
    "issue": 1012,
@@ -88,5 +89,5 @@
    "enlace": "https://youtu.be/wxR1bcbfQVc"
   }
  ],
- "updated": "2026-12-07 06:10 UTC"
+ "updated": "2026-12-07 06:12 UTC"
 }
