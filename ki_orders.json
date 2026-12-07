@@ -1,23 +1,92 @@
 {
- "updated": "2026-11-28 15:59:48 UTC",
  "pedidos": [
   {
-   "issue": 830,
-   "estado": "abierto",
-   "personaje": "Orchid",
+   "issue": 1015,
    "nivel": "1",
    "maquina": "BOX",
-   "creado": "2026-11-28T15:54:44Z",
-   "titulo": "order kinst box"
+   "estado": "grabando",
+   "creado": "2026-12-07T05:42:03Z",
+   "desc": "Box · nivel 1 · grabando"
   },
   {
-   "issue": 829,
-   "estado": "abierto",
-   "personaje": "Orchid",
-   "nivel": "1",
+   "issue": 1012,
+   "nivel": "?",
    "maquina": "BOX",
-   "creado": "2026-11-28T15:36:45Z",
-   "titulo": "order kinst box"
+   "estado": "publicado",
+   "creado": "2026-12-06T21:23:59Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/yIeeQHWI5-M"
+  },
+  {
+   "issue": 1011,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-06T07:47:26Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1010,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-06T07:45:26Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1009,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T05:09:25Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/aI7mijtBNBE"
+  },
+  {
+   "issue": 1008,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T03:48:20Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/sN6Uev_P_b8"
+  },
+  {
+   "issue": 1007,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T03:42:42Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/e1cNwhoWasA"
+  },
+  {
+   "issue": 1006,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T03:37:47Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/aWiDYRokIW0"
+  },
+  {
+   "issue": 1005,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T03:30:49Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/MMuKwYJwpI8"
+  },
+  {
+   "issue": 1004,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-06T01:48:54Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/wxR1bcbfQVc"
   }
- ]
+ ],
+ "updated": "2026-12-07 06:04 UTC"
 }
