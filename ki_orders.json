@@ -1,20 +1,55 @@
 {
  "pedidos": [
   {
-   "issue": 1026,
+   "issue": 1030,
    "nivel": "1",
    "maquina": "BOX",
    "estado": "renderizando",
-   "creado": "2026-12-10T02:52:35Z",
+   "creado": "2026-12-11T21:27:44Z",
    "desc": "Box · nivel 1 · renderizando"
+  },
+  {
+   "issue": 1029,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-10T22:47:17Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/zXTPx17dM1k"
+  },
+  {
+   "issue": 1028,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "retenido",
+   "creado": "2026-12-10T04:26:02Z",
+   "desc": "Box · nivel ? · retenido en revisión"
+  },
+  {
+   "issue": 1027,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "retenido",
+   "creado": "2026-12-10T06:54:50Z",
+   "desc": "Box · nivel ? · retenido en revisión"
+  },
+  {
+   "issue": 1026,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-10T03:59:19Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/WpPGtx9lkm4"
   },
   {
    "issue": 1025,
    "nivel": "?",
    "maquina": "BOX",
-   "estado": "retenido",
-   "creado": "2026-12-10T02:49:23Z",
-   "desc": "Box · nivel ? · retenido en revisión"
+   "estado": "publicado",
+   "creado": "2026-12-10T03:51:19Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/wv7DxrDWNxY"
   },
   {
    "issue": 1024,
@@ -51,43 +86,7 @@
    "creado": "2026-12-09T17:51:09Z",
    "desc": "Box · nivel ? · publicado",
    "enlace": "https://youtu.be/GcIdMJn0fQo"
-  },
-  {
-   "issue": 1019,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-09T03:47:55Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/PSbdz_bxGFQ"
-  },
-  {
-   "issue": 1018,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-09T03:08:55Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/BekxgEll7sM"
-  },
-  {
-   "issue": 1017,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-08T20:24:17Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/-SCvYdEcxiY"
-  },
-  {
-   "issue": 1016,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-08T02:07:44Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/rjOE1uN0TVw"
   }
  ],
- "updated": "2026-12-10 02:52 UTC"
+ "updated": "2026-12-11 21:27 UTC"
 }
