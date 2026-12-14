@@ -10,19 +10,19 @@
   },
   {
    "issue": 1049,
-   "nivel": "?",
+   "nivel": "1",
    "maquina": "BOX",
-   "estado": "retenido",
-   "creado": "2026-12-14T00:32:58Z",
-   "desc": "Box · nivel ? · retenido en revisión"
+   "estado": "renderizando",
+   "creado": "2026-12-14T01:12:04Z",
+   "desc": "Box · nivel 1 · renderizando"
   },
   {
    "issue": 1048,
-   "nivel": "1",
+   "nivel": "?",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-14T01:09:38Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "retenido",
+   "creado": "2026-12-14T01:10:21Z",
+   "desc": "Box · nivel ? · retenido en revisión"
   },
   {
    "issue": 1047,
@@ -86,5 +86,5 @@
    "enlace": "https://youtu.be/GgxQt0GWz7w"
   }
  ],
- "updated": "2026-12-14 01:09 UTC"
+ "updated": "2026-12-14 01:12 UTC"
 }
