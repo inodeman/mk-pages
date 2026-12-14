@@ -2,19 +2,19 @@
  "pedidos": [
   {
    "issue": 1051,
-   "nivel": "?",
+   "nivel": "1",
    "maquina": "BOX",
-   "estado": "retenido",
-   "creado": "2026-12-14T03:18:33Z",
-   "desc": "Box · nivel ? · retenido en revisión"
+   "estado": "renderizando",
+   "creado": "2026-12-14T03:52:59Z",
+   "desc": "Box · nivel 1 · renderizando"
   },
   {
    "issue": 1050,
-   "nivel": "1",
+   "nivel": "?",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-14T03:28:21Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "retenido",
+   "creado": "2026-12-14T03:29:25Z",
+   "desc": "Box · nivel ? · retenido en revisión"
   },
   {
    "issue": 1049,
@@ -85,5 +85,5 @@
    "desc": "Box · nivel ? · retenido en revisión"
   }
  ],
- "updated": "2026-12-14 03:28 UTC"
+ "updated": "2026-12-14 03:52 UTC"
 }
