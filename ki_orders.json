@@ -1,12 +1,44 @@
 {
  "pedidos": [
   {
-   "issue": 1051,
+   "issue": 1061,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-14T05:57:58Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "renderizando",
+   "creado": "2026-12-21T00:06:41Z",
+   "desc": "Box · nivel 1 · renderizando"
+  },
+  {
+   "issue": 1060,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-20T22:15:36Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1058,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-18T04:19:41Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1052,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "sin_espacio",
+   "creado": "2026-12-17T19:38:32Z",
+   "desc": "Box · nivel ? · sin espacio en disco"
+  },
+  {
+   "issue": 1051,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "retenido",
+   "creado": "2026-12-14T05:58:57Z",
+   "desc": "Box · nivel ? · retenido en revisión"
   },
   {
    "issue": 1050,
@@ -48,42 +80,7 @@
    "creado": "2026-12-13T22:16:19Z",
    "desc": "Box · nivel ? · publicado",
    "enlace": "https://youtu.be/1JsWhT5Rm7E"
-  },
-  {
-   "issue": 1045,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-13T22:07:55Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/e9VjVRdUQi8"
-  },
-  {
-   "issue": 1044,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-13T16:05:49Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/wbxuFM5dTJE"
-  },
-  {
-   "issue": 1043,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-13T14:08:31Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/LwrnR3-arc8"
-  },
-  {
-   "issue": 1042,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "retenido",
-   "creado": "2026-12-13T07:58:20Z",
-   "desc": "Box · nivel ? · retenido en revisión"
   }
  ],
- "updated": "2026-12-14 05:57 UTC"
+ "updated": "2026-12-21 00:06 UTC"
 }
