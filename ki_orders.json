@@ -4,9 +4,9 @@
    "issue": 1062,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "renderizando",
-   "creado": "2026-12-21T02:52:43Z",
-   "desc": "Box · nivel 1 · renderizando"
+   "estado": "revisando",
+   "creado": "2026-12-21T02:58:32Z",
+   "desc": "Box · nivel 1 · revisando"
   },
   {
    "issue": 1061,
@@ -82,5 +82,5 @@
    "desc": "Box · nivel ? · retenido en revisión"
   }
  ],
- "updated": "2026-12-21 02:52 UTC"
+ "updated": "2026-12-21 02:58 UTC"
 }
