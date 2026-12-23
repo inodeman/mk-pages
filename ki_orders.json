@@ -4,9 +4,9 @@
    "issue": 1068,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "renderizando",
-   "creado": "2026-12-23T15:10:09Z",
-   "desc": "Box · nivel 1 · renderizando"
+   "estado": "revisando",
+   "creado": "2026-12-23T15:13:27Z",
+   "desc": "Box · nivel 1 · revisando"
   },
   {
    "issue": 1067,
@@ -88,5 +88,5 @@
    "desc": "Box · nivel ? · error de grabación"
   }
  ],
- "updated": "2026-12-23 15:10 UTC"
+ "updated": "2026-12-23 15:13 UTC"
 }
