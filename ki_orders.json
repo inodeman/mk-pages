@@ -4,9 +4,9 @@
    "issue": 1076,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "renderizando",
-   "creado": "2026-12-25T00:33:51Z",
-   "desc": "Box · nivel 1 · renderizando"
+   "estado": "revisando",
+   "creado": "2026-12-25T00:36:49Z",
+   "desc": "Box · nivel 1 · revisando"
   },
   {
    "issue": 1075,
@@ -90,5 +90,5 @@
    "enlace": "https://youtu.be/KwSyNnUPyIo"
   }
  ],
- "updated": "2026-12-25 00:33 UTC"
+ "updated": "2026-12-25 00:36 UTC"
 }
