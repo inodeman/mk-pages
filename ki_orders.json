@@ -1,12 +1,45 @@
 {
  "pedidos": [
   {
-   "issue": 1104,
+   "issue": 1108,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-27T18:54:47Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1107,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-27T18:53:45Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1106,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "error_grabacion",
+   "creado": "2026-12-27T18:52:42Z",
+   "desc": "Box · nivel ? · error de grabación"
+  },
+  {
+   "issue": 1105,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-27T05:22:17Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "renderizando",
+   "creado": "2026-12-27T19:08:03Z",
+   "desc": "Box · nivel 1 · renderizando"
+  },
+  {
+   "issue": 1104,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-27T05:23:19Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/dkjss5ub_ts"
   },
   {
    "issue": 1103,
@@ -52,43 +85,7 @@
    "creado": "2026-12-27T00:11:46Z",
    "desc": "Box · nivel ? · publicado",
    "enlace": "https://youtu.be/ba7RGD47y0A"
-  },
-  {
-   "issue": 1098,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-26T23:37:51Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/TYwV_AfMgXg"
-  },
-  {
-   "issue": 1097,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-26T19:14:45Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/irRojva2_bQ"
-  },
-  {
-   "issue": 1096,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-26T18:38:59Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/uqOlXvtNyLw"
-  },
-  {
-   "issue": 1095,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-26T18:10:25Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/Pe9UoXNZ-8Q"
   }
  ],
- "updated": "2026-12-27 05:22 UTC"
+ "updated": "2026-12-27 19:08 UTC"
 }
