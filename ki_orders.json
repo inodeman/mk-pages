@@ -1,12 +1,21 @@
 {
  "pedidos": [
   {
-   "issue": 1114,
+   "issue": 1115,
    "nivel": "1",
    "maquina": "BOX",
-   "estado": "revisando",
-   "creado": "2026-12-30T17:30:15Z",
-   "desc": "Box · nivel 1 · revisando"
+   "estado": "renderizando",
+   "creado": "2026-12-30T17:43:03Z",
+   "desc": "Box · nivel 1 · renderizando"
+  },
+  {
+   "issue": 1114,
+   "nivel": "?",
+   "maquina": "BOX",
+   "estado": "publicado",
+   "creado": "2026-12-30T17:33:09Z",
+   "desc": "Box · nivel ? · publicado",
+   "enlace": "https://youtu.be/kicNuFhq58o"
   },
   {
    "issue": 1113,
@@ -72,16 +81,7 @@
    "estado": "retenido",
    "creado": "2026-12-27T20:14:46Z",
    "desc": "Box · nivel ? · retenido en revisión"
-  },
-  {
-   "issue": 1105,
-   "nivel": "?",
-   "maquina": "BOX",
-   "estado": "publicado",
-   "creado": "2026-12-27T19:38:26Z",
-   "desc": "Box · nivel ? · publicado",
-   "enlace": "https://youtu.be/UMW26J32IJY"
   }
  ],
- "updated": "2026-12-30 17:30 UTC"
+ "updated": "2026-12-30 17:43 UTC"
 }
